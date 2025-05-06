@@ -61,7 +61,8 @@ typedef enum TSInputEncoding {
   TSInputEncodingUTF8,
   TSInputEncodingUTF16LE,
   TSInputEncodingUTF16BE,
-  TSInputEncodingCustom
+  TSInputEncodingCustom,
+  TSInputEncodingUTF16 = TSInputEncodingUTF16LE, // 新增，用逗号隔开
 } TSInputEncoding;
 
 typedef enum TSSymbolType {
@@ -1464,6 +1465,8 @@ void ts_set_allocator(
 	void *(*new_realloc)(void *, size_t),
 	void (*new_free)(void *)
 );
+
+#include "tree_sitter/parser.h"
 
 #ifdef __cplusplus
 }
