@@ -31,7 +31,7 @@ regex.workspace = true
 
 [dependencies.wasmtime]
 git = "https://github.com/bytecodealliance/wasmtime"
-rev = "v16.0.0"
+rev = "v45.0.2"
 optional = true
 default-features = false
 features = ["cranelift"]
